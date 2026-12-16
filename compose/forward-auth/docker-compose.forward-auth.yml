@@ -17,7 +17,7 @@ name: authentik
 
 services:
   traefik:
-    image: traefik:v3.8.2@sha256:b114cdf6456253991fb0e3e2dbc44bb90db44b3098eb1a67e7877212757b181f
+    image: traefik:v3.8.2@sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968
     restart: unless-stopped
     command:
       - --providers.docker=true
