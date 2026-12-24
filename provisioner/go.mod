@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/go-openapi/runtime v0.36.0
-	goauthentik.io/api/v3 v3.2026080.2
+	goauthentik.io/api/v3 v3.2026110.1
 )
 
 require (
