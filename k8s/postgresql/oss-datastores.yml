@@ -54,7 +54,7 @@ spec:
     spec:
       containers:
       - name: postgresql
-        image: postgres:18-alpine@sha256:d3e1620b530c944afa6e887d22eb899824da68e19c52024bf98f5220c88a65b2
+        image: postgres:19-alpine@sha256:6b82e2d3451fb17269ec8993e3aaad8e02f8d729c8c207a0a3cb83a3e938b6b8
         imagePullPolicy: IfNotPresent
         env:
         - name: POSTGRES_USER
